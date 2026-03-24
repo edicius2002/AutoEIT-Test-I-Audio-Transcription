@@ -1,0 +1,9 @@
+torch
+torchaudio
+librosa
+python-Levenshtein
+silero-vad
+openai-whisper
+transformers
+openai
+python-dotenv
